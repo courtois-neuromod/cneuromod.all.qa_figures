@@ -1,5 +1,5 @@
 {
-  "command": "/home/pbellec/git/cneuromod.all.qa_figures/.venv/bin/invoke run --force",
+  "command": "/home/pbellec/git/cneuromod.all.qa_figures/.venv/bin/invoke run",
   "environment": {
     "lockfiles": {
       "requirements.txt": "714c20031479d767b843b174498922fbd0ed7629a936fc9eb4dc613533a17623",
@@ -23,13 +23,13 @@
       "ruff": "0.16.0",
       "seaborn": "0.13.2"
     },
-    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
     "python": "3.12.12"
   },
   "inputs": {
     "assets": {
       "cneuromod_all": {
-        "commit": "64bdac0367e9cc5a2948d5e78e6866954c9c7986",
+        "commit": "0e3a8f6f6ea134c16060486de485848e1931c24d",
         "resolved_path": "/home/pbellec/git/cneuromod.all",
         "sha256": null
       },
@@ -40,16 +40,16 @@
       }
     },
     "manifest_file": "source_data/MANIFEST.json",
-    "manifest_sha256": "42794909c1e6f53bb0e20293ba310e5295a6809eafe9985bd56b88f19c271c23"
+    "manifest_sha256": "4c26ddac8fb179fd9deef8f1deb3fc91704e3b01c1cc91ba472a328f9fb24cf1"
   },
   "outputs": {
     "figures/atlas_tsnr/network_maps.png": {
-      "sha256": "855c2ed46c48d74d156b84efffb41ae4804034d424fd71d850431e7f8788b798",
-      "size_bytes": 257775
+      "sha256": "1d83e69eae0fd99d936b61d1a57040501462e215d1a038abb194b39bacae81c7",
+      "size_bytes": 257757
     },
     "figures/atlas_tsnr/tsnr_by_region_group.png": {
-      "sha256": "4dad5c7070bef81f65dfa97334b57802cf94f087e2d02a3d6dfe3c9fd64f9993",
-      "size_bytes": 234293
+      "sha256": "7f961b42701ee9c21bd45fb92a6ae86ab8c10fdd364e356b9f1b4921e6a72f8a",
+      "size_bytes": 244335
     },
     "figures/motion_bands/motion_bands_by_dataset_subject.png": {
       "sha256": "db20507838d452fa7b88c27940f6810b0db4b4225f281dfbbd8a01b686404d81",
@@ -64,64 +64,64 @@
       "size_bytes": 767
     },
     "figures/qc_measures/fd_mean_by_dataset.png": {
-      "sha256": "265dc25ded2a77b706b4cc498f692930d4051770886c978e82e1269507fbee5e",
-      "size_bytes": 239730
+      "sha256": "809f986f88ed054b3e6f5c7108848eb9925d0136487ca2e00d5b825acc2eddff",
+      "size_bytes": 239792
     },
     "figures/qc_measures/fd_mean_by_subject.png": {
-      "sha256": "f25a3e38f5c61a5e00525f446b979df6ea0572e721ec2230a41323d3669c1817",
-      "size_bytes": 70022
+      "sha256": "f895384fa7edb5d618d74fa16616a507b3ce97ece775dfea4524b0d3d23e0da2",
+      "size_bytes": 69650
     },
     "figures/qc_measures/fd_prop_gt02_by_subject.png": {
-      "sha256": "0de7c72b903f24e9a4201e8577180aa415e92b8ff24869aef14663bd889d4054",
-      "size_bytes": 73362
+      "sha256": "1faef41636e0de6b314a785599f0b1eb6af00d1dfb604b0e1496332d2d60db6f",
+      "size_bytes": 72885
     },
     "figures/qc_measures/fd_prop_gt05_by_subject.png": {
-      "sha256": "ef7073c676e826ea0a06560f108b0be77a337914627c5861ab434ca61de4e3c9",
-      "size_bytes": 48050
+      "sha256": "628eff202fddb9bd3426441f01bf152013cf5c9caeeaf75b4026b7a7170f36ae",
+      "size_bytes": 48118
     },
     "figures/qc_measures/fd_vs_tsnr.png": {
       "sha256": "ba35ac60d6682c2f95b00873bd811e89d0c2f353c147eaf21168c4bfd6d602ef",
       "size_bytes": 348384
     },
     "figures/qc_measures/tsnr_by_subject.png": {
-      "sha256": "ec4397c1aaf675ddec19ad011ca9dbcb93409ba005ffa9486ef3b3dd54235502",
-      "size_bytes": 161357
+      "sha256": "9a3a4e1594efdd37d72ef2acf73b819c488b5f1ff7961da960cdd197ab9bf516",
+      "size_bytes": 161293
     },
     "figures/tsnr_maps/all_datasets_avgtsnr.png": {
-      "sha256": "5c83738b7b801b22c793c1d732a8a0ba01b9aa0470700f4897b803179ce925da",
-      "size_bytes": 201206
+      "sha256": "7cabecd9e2337287a5bf4bbeff4d9948c56cc78e9f2c0ce91f791a371c71f3d6",
+      "size_bytes": 199793
     },
     "figures/tsnr_maps/all_datasets_avgtsnr_coronal.png": {
-      "sha256": "d640f4c65513cdfe4ff7db55f91069ccf3f9915ef917b02986ba7192184775f3",
-      "size_bytes": 258955
+      "sha256": "e78b5023b8ed1f6677afeb0ff30cae4f0c265ceac8d0e96f4da937a6f2f33428",
+      "size_bytes": 259079
     },
     "figures/tsnr_maps/all_datasets_avgtsnr_sagittal.png": {
-      "sha256": "ba7728d1ea977a2c6ef4bca82417ec6d6111c8dfb2f6de19fec28f380e3761e6",
-      "size_bytes": 290772
+      "sha256": "9cd4401cabd92847203e7f690f8bf2c54c502a8ecb8b94695b4e3056c74a31f8",
+      "size_bytes": 289983
     },
     "figures/tsnr_maps/all_datasets_coverage.png": {
-      "sha256": "9f6521e98f95251cc11ac4259b7d3a83a56564c5c40fbd29b6e4d97f1e3f82f4",
-      "size_bytes": 205453
+      "sha256": "48928582c8b1cd59633ce8fe5776678f84309897feb00adfee08e8da78718e17",
+      "size_bytes": 208377
     },
     "figures/tsnr_maps/all_datasets_coverage_coronal.png": {
-      "sha256": "41062906efacd776c88df9be7376e54b65f8d08862d98c3f44537942b07de7fc",
-      "size_bytes": 539051
+      "sha256": "e635158a05987d2175d7aa3d89aebd0b7d1444c7ddff09113ae80e1768c3e703",
+      "size_bytes": 549344
     },
     "figures/tsnr_maps/all_datasets_coverage_sagittal.png": {
-      "sha256": "248fd02ad752f2c3c146d561a755fa332419ed8abbc28310da0e30e599b32c10",
-      "size_bytes": 605056
+      "sha256": "f03ce58d9de08f089815af76d7a0e4400cc9941c3ed82d137be7930f437cb5ff",
+      "size_bytes": 620360
     },
     "figures/tsnr_maps/all_datasets_coverage_thr10.png": {
-      "sha256": "fe621606bd55dc3a4eebd5109ce8199f0e762a26826c7f267bae419f3e017732",
-      "size_bytes": 164832
+      "sha256": "96ae3b4dbf8745ba3bd4c9e731984082e06a517a9a1f6749d20af61b2ade737e",
+      "size_bytes": 166616
     },
     "figures/tsnr_maps/all_datasets_coverage_thr10_coronal.png": {
-      "sha256": "3535220b4087e667f97ee5647ac2e88dcc251b71ad599ea8aa3a391389fd683d",
-      "size_bytes": 441696
+      "sha256": "1041a8078ba31511532394e8d6aca1d06f21fecb65c70e2da0ef61201b880f29",
+      "size_bytes": 448795
     },
     "figures/tsnr_maps/all_datasets_coverage_thr10_sagittal.png": {
-      "sha256": "a98541aeca2ede0037de6aee713c88cc351b8fde6ad1cdfdf29d3426bfe43f08",
-      "size_bytes": 483006
+      "sha256": "ef478e1d909b9ed49897708f1f23db18a26076aa1c791ba273b22f7380767753",
+      "size_bytes": 490934
     },
     "figures/tsnr_maps/floc_avgtsnr.png": {
       "sha256": "7ee9fd804f89a8ee871f5e40f34860763eb5a71414ed65a23423ff14506bd985",
@@ -196,100 +196,112 @@
       "size_bytes": 286124
     },
     "figures/tsnr_maps/friends_avgtsnr.png": {
-      "sha256": "ede223cee19eeaa1f8f1562efc95bfb21660b9a9bca4828155a3e3b1e814d434",
-      "size_bytes": 380676
+      "sha256": "0e37fb80e22de29cfd5f3a29513a3cc43ffe92e5d7c0bb448e5d41bd408db99e",
+      "size_bytes": 376211
     },
     "figures/tsnr_maps/friends_avgtsnr_coronal.png": {
-      "sha256": "e85accea7d04120948ae669689d7b40525beb2e61fc83d88f3778c9b48c35992",
-      "size_bytes": 265287
+      "sha256": "6829837ac525ec83395b44631ae2170d2277ec43e1b8f3b912bcbd59063a03a5",
+      "size_bytes": 262073
     },
     "figures/tsnr_maps/friends_avgtsnr_sagittal.png": {
-      "sha256": "e943f726e2fec006b3b18e9e89219ce005ab7c47007ac83b837441adc40352f3",
-      "size_bytes": 297590
+      "sha256": "4d749e6ebee98d8ab387c94b7259ebe63bf1d2d28a76a68f9efa28816a3699e1",
+      "size_bytes": 293687
     },
     "figures/tsnr_maps/friends_coverage.png": {
-      "sha256": "ae1ba2d4027cdd90adc1c6e525728817160a6bbda29a3e4605ac5f41ea3a17b2",
-      "size_bytes": 673507
+      "sha256": "328e9156b59136cd92fc0cb6836baae1912aebb66fde1bf3606fbbba5e26c520",
+      "size_bytes": 671465
     },
     "figures/tsnr_maps/friends_coverage_coronal.png": {
-      "sha256": "64203c1751f6a5bd737c1341b85e2d9de7132cf65f98ad73c8044d7c08956920",
-      "size_bytes": 474510
+      "sha256": "cde189feb8d96fc41bfddbf4ebd804d52c5ebd38262de954efe4c93d1d7fa440",
+      "size_bytes": 472292
     },
     "figures/tsnr_maps/friends_coverage_sagittal.png": {
-      "sha256": "587a0c5ae3db46ef48953082881dcd5a5a769cba100121f5dfbcdc052a0631e9",
-      "size_bytes": 525910
+      "sha256": "2d66edb19a7e836668d356400f41298366dbdbbe682cf1e0b78e0cff8707589d",
+      "size_bytes": 522230
     },
     "figures/tsnr_maps/friends_coverage_thr10.png": {
-      "sha256": "78047cddfbffaf262bc3145cc1daa051558ba82ec4795a60c8de72b02677f9ab",
-      "size_bytes": 586219
+      "sha256": "194a2bc9cfafeb324b64066f3664ce4af451abdc1ea301ced336e045c4554263",
+      "size_bytes": 584714
     },
     "figures/tsnr_maps/friends_coverage_thr10_coronal.png": {
-      "sha256": "feab79a106593bf72a240f9b1499efe00cb49bd9d48c5080aa7f88a2e11bb9a3",
-      "size_bytes": 415068
+      "sha256": "f8419d30c9032eff2bc3e72fff61aed140ba492f1ea9c60e8b0068779d6d4bfe",
+      "size_bytes": 414607
     },
     "figures/tsnr_maps/friends_coverage_thr10_sagittal.png": {
-      "sha256": "711fa286f63bedbb4cf9975666c656bf87015e759a49227d7118a661bb8bcada",
-      "size_bytes": 455554
+      "sha256": "97f2b3beaa15f7330a193c367589b1429b3edf8dd7f02dce7d5519279838be95",
+      "size_bytes": 455304
     },
     "figures/tsnr_maps/friends_sub-01_avgtsnr.png": {
-      "sha256": "65b101e4b5c86a3e218211ba9911c011c888d22d6e2afbe25aeb0852511a7792",
-      "size_bytes": 400860
+      "sha256": "e3562cfb14c0390bf6e643d80d88bdee75ac57c66c7828e0f37fd977081fd1ba",
+      "size_bytes": 400589
     },
     "figures/tsnr_maps/friends_sub-01_avgtsnr_coronal.png": {
-      "sha256": "c09f10c8ec5f551e6e4baf6f179d113d0f29de078e6e9d3973ef0e96ae8b363e",
-      "size_bytes": 288109
+      "sha256": "6de93a2307bd312a8bf5078050172740f07db45508fbed9d4bbcb60984c0c32c",
+      "size_bytes": 287440
     },
     "figures/tsnr_maps/friends_sub-01_avgtsnr_sagittal.png": {
-      "sha256": "37417e763dd4f2902fe2a15602656b802d57b168850fc93f877156a2cc93a122",
-      "size_bytes": 308663
+      "sha256": "81f144769fb9682015232081c8fb736e27741452acc06ded4c2cdae042566eae",
+      "size_bytes": 308094
     },
     "figures/tsnr_maps/friends_sub-02_avgtsnr.png": {
-      "sha256": "6f48fc2b67b373cda773e74cf96a53449a19933711f618a6082259b20fdb97b7",
-      "size_bytes": 410700
+      "sha256": "aaf366c1cd3dfa424efcdab4d1a103e820227151f4fed11335594c74a803725c",
+      "size_bytes": 410983
     },
     "figures/tsnr_maps/friends_sub-02_avgtsnr_coronal.png": {
-      "sha256": "e9596f5c845a431375fb7258df4990cb7c22e1dd1ef077773c76bd1fa47b6164",
-      "size_bytes": 274667
+      "sha256": "df6dec91908bae1b227f3f9c593d9b986f83c527d9e86076bfed94f5ff200096",
+      "size_bytes": 274695
     },
     "figures/tsnr_maps/friends_sub-02_avgtsnr_sagittal.png": {
-      "sha256": "428a58550700aa1880b79160e5e21594ac6e5c507297bd2264d244860daffc04",
-      "size_bytes": 295357
+      "sha256": "cb72549c6cd52d6d42460c3faf825f0d51935337663c7cf15e6e475a9216d9d1",
+      "size_bytes": 295178
     },
     "figures/tsnr_maps/friends_sub-03_avgtsnr.png": {
-      "sha256": "235922d65312fc6b966de1f2b2b58b4278161571a0757c5a2ba546db94329f20",
-      "size_bytes": 393041
+      "sha256": "e5f982f99f204c9b5546257f832ce0fb128d987acb0fe7073fa6f9825866cb4a",
+      "size_bytes": 393142
     },
     "figures/tsnr_maps/friends_sub-03_avgtsnr_coronal.png": {
-      "sha256": "94494c35da5d79328f0b2d35aee03fde56e88fef06d4d6d91d2252bce3e22692",
-      "size_bytes": 270378
+      "sha256": "6d3ccc69142849591615bf4b39c6667c9b4cebf0405bb9befc947b291d2862cd",
+      "size_bytes": 270286
     },
     "figures/tsnr_maps/friends_sub-03_avgtsnr_sagittal.png": {
-      "sha256": "e5224761a43087557b568066fa2e9835629feb9d84264449abab6fed8bb9cea6",
-      "size_bytes": 296794
+      "sha256": "3ac9982f1b1db84fd248b378c4913aece7d9e01a320fe3c4e656fd0e469375b3",
+      "size_bytes": 296524
+    },
+    "figures/tsnr_maps/friends_sub-04_avgtsnr.png": {
+      "sha256": "935e636de0e833e1170925a74f05be5e248af79adb3646951173e8845d10deb8",
+      "size_bytes": 402348
+    },
+    "figures/tsnr_maps/friends_sub-04_avgtsnr_coronal.png": {
+      "sha256": "dfcd5fb83cc523faa456e0aae7a9f6e9f297431e854e131e859004a5ace26606",
+      "size_bytes": 274212
+    },
+    "figures/tsnr_maps/friends_sub-04_avgtsnr_sagittal.png": {
+      "sha256": "82921bd5a9c2f706460ee0da7c604af8dfaaf6eaa1841a9d452ad3a640a9acd2",
+      "size_bytes": 298906
     },
     "figures/tsnr_maps/friends_sub-05_avgtsnr.png": {
-      "sha256": "6615962616f2c72c4464de30bdb4c3b9132daa6c48d0da4aa6ccb9c98c950688",
-      "size_bytes": 420611
+      "sha256": "b2bc032606d1fac17699d14ea40dd9bf96ee4ec0bbb7247b1a0a809acab1a5c8",
+      "size_bytes": 420797
     },
     "figures/tsnr_maps/friends_sub-05_avgtsnr_coronal.png": {
-      "sha256": "49e8d10b2f057ac887a711aa0022645428a9771d9cc4130e639638e36cae0081",
-      "size_bytes": 285299
+      "sha256": "68c01e10c6b779e311ec23b619c6520d39c246001852bc73de7884788e03d002",
+      "size_bytes": 285501
     },
     "figures/tsnr_maps/friends_sub-05_avgtsnr_sagittal.png": {
-      "sha256": "c4ea20d4472a4350f870aa2ad3589f5a691a75e2263eb659086d49442dd6c595",
-      "size_bytes": 313304
+      "sha256": "0253b96aee0e01d55ff8172c313f4d53e4ba92d7de872253e310f25f64306fc2",
+      "size_bytes": 313698
     },
     "figures/tsnr_maps/friends_sub-06_avgtsnr.png": {
-      "sha256": "1189c05a520fa8dc90d139b6519bfe7300d711e8e41a750a871d543fbac4c60d",
-      "size_bytes": 406760
+      "sha256": "5073431b7521773ac21b2d92419dacd37f0804914c74e9b690df8f41618ae15a",
+      "size_bytes": 407224
     },
     "figures/tsnr_maps/friends_sub-06_avgtsnr_coronal.png": {
-      "sha256": "64e8982afa191c2055ce3e4939420b15ee5f2b8cd2e184dbdb531a33549f3e44",
-      "size_bytes": 288768
+      "sha256": "27560a10f03d59e46b022511e307aa02bd98edb3b3f4cb9d1f623d0a0bc985fa",
+      "size_bytes": 289141
     },
     "figures/tsnr_maps/friends_sub-06_avgtsnr_sagittal.png": {
-      "sha256": "40532a86171a684fc50d6fd9374fee3cbf3693484392f89768e9e57f9c710139",
-      "size_bytes": 317303
+      "sha256": "6e7764db3278dd2432fa1a342074b6f72802c416bb320d94fd0ec5c200f359a9",
+      "size_bytes": 317781
     },
     "figures/tsnr_maps/gamepad_avgtsnr.png": {
       "sha256": "1f64b85551beab81338d17143376c8288e0df43106cecf2c564a92231c7c67e5",
@@ -375,41 +387,137 @@
       "sha256": "d8670a9cd80ffffc7d886d8d20bc8c948e7edd6b844c8493df32969c5fe9931b",
       "size_bytes": 319317
     },
+    "figures/tsnr_maps/harrypotter_avgtsnr.png": {
+      "sha256": "7c26790db80fe9f29dc8c33580727acd3d59728121199a9a52c7730f09449a10",
+      "size_bytes": 414031
+    },
+    "figures/tsnr_maps/harrypotter_avgtsnr_coronal.png": {
+      "sha256": "37c9f3d963c114bf302b355fac209c38b2374d4a4ef491bb51b420948ac3a014",
+      "size_bytes": 287104
+    },
+    "figures/tsnr_maps/harrypotter_avgtsnr_sagittal.png": {
+      "sha256": "6b7c081cda411a66861f295b68fef6c8781f87d0c383a579728ef884cc8f773d",
+      "size_bytes": 317421
+    },
+    "figures/tsnr_maps/harrypotter_coverage.png": {
+      "sha256": "8c9a45e0e5d802c025c3186e5a5fa705ec4a680787d0909b3c546280c22059c6",
+      "size_bytes": 697001
+    },
+    "figures/tsnr_maps/harrypotter_coverage_coronal.png": {
+      "sha256": "78301d43f1c52ec5834cb611e8a7b133410489a0b59036ada0dc4545511c822b",
+      "size_bytes": 489607
+    },
+    "figures/tsnr_maps/harrypotter_coverage_sagittal.png": {
+      "sha256": "26226b82643d3f46b18457a72deddb6e2c83b549c09f66f1983d25011b0f1645",
+      "size_bytes": 546094
+    },
+    "figures/tsnr_maps/harrypotter_coverage_thr10.png": {
+      "sha256": "d19eb04a96b4054c518659d0b1e4f3e74602aae1a92440c756996c70107b7453",
+      "size_bytes": 595749
+    },
+    "figures/tsnr_maps/harrypotter_coverage_thr10_coronal.png": {
+      "sha256": "432ba3f6aef4ce7ca09c7fbf22819ab798cdd839e6f0beb9040c372b35d4d10d",
+      "size_bytes": 421783
+    },
+    "figures/tsnr_maps/harrypotter_coverage_thr10_sagittal.png": {
+      "sha256": "2fa09ad36207a68d197e06716970d0e78810301c9c9e3ac28820a9ef7ef86eaf",
+      "size_bytes": 463952
+    },
+    "figures/tsnr_maps/harrypotter_sub-01_avgtsnr.png": {
+      "sha256": "9a3b1e624241dbc80b7bceecdc14516e9360cf3a1716aea6ea053c327378c49a",
+      "size_bytes": 446368
+    },
+    "figures/tsnr_maps/harrypotter_sub-01_avgtsnr_coronal.png": {
+      "sha256": "7e19e7e06ffe1b829fb683ed8b3670b91fe682432a7e5085c1341fc4432d6a60",
+      "size_bytes": 311464
+    },
+    "figures/tsnr_maps/harrypotter_sub-01_avgtsnr_sagittal.png": {
+      "sha256": "4e911fed51216a0fbbfd0d1bca6710ab83d234eacf8446d8831b28fb22c00891",
+      "size_bytes": 332173
+    },
+    "figures/tsnr_maps/harrypotter_sub-02_avgtsnr.png": {
+      "sha256": "702882d528a839f5ba58c4e44793528f385defe33c2d5dab7f73e370b10809aa",
+      "size_bytes": 446576
+    },
+    "figures/tsnr_maps/harrypotter_sub-02_avgtsnr_coronal.png": {
+      "sha256": "ad05a11d7565feedfb16d0b67d5ada5840895034cb02df00741cd9e917704841",
+      "size_bytes": 295372
+    },
+    "figures/tsnr_maps/harrypotter_sub-02_avgtsnr_sagittal.png": {
+      "sha256": "8cadab4773fb488300297dec5dc56e6c23ca4d99b4957bc0ce4d0cbda7a49825",
+      "size_bytes": 314655
+    },
+    "figures/tsnr_maps/harrypotter_sub-03_avgtsnr.png": {
+      "sha256": "ce4dfb6fad1e0bc8dbe6a7a3ecbadaff486e5478a0832448e3cf692d9b4451fa",
+      "size_bytes": 427572
+    },
+    "figures/tsnr_maps/harrypotter_sub-03_avgtsnr_coronal.png": {
+      "sha256": "4b5d78391edfe42dc700df613f27f412b19d02aef9e789b7b8608520ce4a4ca5",
+      "size_bytes": 284932
+    },
+    "figures/tsnr_maps/harrypotter_sub-03_avgtsnr_sagittal.png": {
+      "sha256": "16d9be4609177ab44b0a7d89925cae1b80d40bc469ee57e3fc6e382497cc4639",
+      "size_bytes": 313342
+    },
+    "figures/tsnr_maps/harrypotter_sub-05_avgtsnr.png": {
+      "sha256": "f2b4c407e9bb250b7e8f2480a5b484b5e3d040936f1e15aa43a76f1490b3b09e",
+      "size_bytes": 448304
+    },
+    "figures/tsnr_maps/harrypotter_sub-05_avgtsnr_coronal.png": {
+      "sha256": "0fd5515137020638ec1c11e45e229c51345f53092938f3d7ff7e4439aada981a",
+      "size_bytes": 302932
+    },
+    "figures/tsnr_maps/harrypotter_sub-05_avgtsnr_sagittal.png": {
+      "sha256": "009d2ca6694ec858c1dc9800bf8f0e85abe25f2f7f9cec48b6fb1c5a94852c0e",
+      "size_bytes": 332763
+    },
+    "figures/tsnr_maps/harrypotter_sub-06_avgtsnr.png": {
+      "sha256": "b43299cc57b803560279f1c927b7c7eb0db7779bf46776de8224ad257e5fe9bc",
+      "size_bytes": 448593
+    },
+    "figures/tsnr_maps/harrypotter_sub-06_avgtsnr_coronal.png": {
+      "sha256": "92e09fabcda1464e403a55fb87c193d9f30cade553b52babb544b48206872e86",
+      "size_bytes": 309040
+    },
+    "figures/tsnr_maps/harrypotter_sub-06_avgtsnr_sagittal.png": {
+      "sha256": "8d81b989df1d91474caefa92a113aa5482741c8aacc49be88a11eca571ee85b2",
+      "size_bytes": 336509
+    },
     "figures/tsnr_maps/hcptrt_avgtsnr.png": {
-      "sha256": "aad4d62a09ba30fedf873aca3ac6b286e9217b9c8ed2d573a11c6d224e3a592e",
-      "size_bytes": 375910
+      "sha256": "4e803feff5eecbfd447900d86155318ec05409d019666d87514fec6f89dcd773",
+      "size_bytes": 369811
     },
     "figures/tsnr_maps/hcptrt_avgtsnr_coronal.png": {
-      "sha256": "bd6e0bab084ceadebb1ab7e0752fb3db3effc64242f88181f50ff1650d6f670a",
-      "size_bytes": 258370
+      "sha256": "a9924db5cbfc56a00e5e9a3e2bfb955bc42b88ab52bb2324e1585bdbe69c6cfd",
+      "size_bytes": 254908
     },
     "figures/tsnr_maps/hcptrt_avgtsnr_sagittal.png": {
-      "sha256": "517c945c7f507fdb4899d524e7d233a0f03655895c3b071938804ee52fd65824",
-      "size_bytes": 291399
+      "sha256": "7a51724f379db3877a57301a709e4adcd4f239639a48ac418ece3039be96bd50",
+      "size_bytes": 286022
     },
     "figures/tsnr_maps/hcptrt_coverage.png": {
-      "sha256": "821bf6d5102b1211728d2c0c7f5fb7e9d4d20a85662171ea76094f57948857d1",
-      "size_bytes": 644580
+      "sha256": "326a5a8e8a1533532e5dfc7bd1a004f0a7bae351fddba86cda665dcc208da985",
+      "size_bytes": 642152
     },
     "figures/tsnr_maps/hcptrt_coverage_coronal.png": {
-      "sha256": "9706dd259281b58788c944ee843d3399a267628c1ca5166ec89aa7d935b2616f",
-      "size_bytes": 455312
+      "sha256": "398058b0dfaccd722ffa7847ec8ecf6c7424cb4481e8dcf72bdeaae141783ff8",
+      "size_bytes": 454354
     },
     "figures/tsnr_maps/hcptrt_coverage_sagittal.png": {
-      "sha256": "0ca0328b052b919d7fc0ba20b1b1a91ccbbec350f6e99f4d6ee8080230d0b3a4",
-      "size_bytes": 501272
+      "sha256": "20f28b32a331d57be63969db1ee68c5e2c26c9e83a964d943b1fcd4c9d9ae1ce",
+      "size_bytes": 498897
     },
     "figures/tsnr_maps/hcptrt_coverage_thr10.png": {
-      "sha256": "a64f62c3f9c08cf248daf40dbeda41fadacc71f62ad7aa9acb12f16ab1d788fe",
-      "size_bytes": 571563
+      "sha256": "f9bdad08fbd03b9febbad8f3550b1a21c1768fbe40243975b6d794902450b894",
+      "size_bytes": 570752
     },
     "figures/tsnr_maps/hcptrt_coverage_thr10_coronal.png": {
-      "sha256": "c80502eca317968f575bdcc164e40a87641cd5e3426ffa757ca01f4b056e6e65",
-      "size_bytes": 404894
+      "sha256": "656def2ee4f8d807a7f55330368b5c17c763361ea07db262beb0da3eec368ece",
+      "size_bytes": 404634
     },
     "figures/tsnr_maps/hcptrt_coverage_thr10_sagittal.png": {
-      "sha256": "5a92282fdbbf565b82c0956cfa1dbceea1fa20e43497b45c1e0d8e723c03e983",
-      "size_bytes": 444799
+      "sha256": "4c36e4781c34c298145d695accd3dcbb8cea7c03cccc9ceaa5bd915761889c9f",
+      "size_bytes": 445160
     },
     "figures/tsnr_maps/hcptrt_sub-01_avgtsnr.png": {
       "sha256": "2eef2b30ec391be77952ddd6217dadc1af8f63e6c0af7a9093f0240a2944dc4b",
@@ -446,6 +554,18 @@
     "figures/tsnr_maps/hcptrt_sub-03_avgtsnr_sagittal.png": {
       "sha256": "c3b5e325f2115272dccdbeaae135df826a1f9886a96fa95913233b2b97b4697d",
       "size_bytes": 279718
+    },
+    "figures/tsnr_maps/hcptrt_sub-04_avgtsnr.png": {
+      "sha256": "2af4b6c4feaf5cb9311bcf0ede04db590779fc83dfda9559428823058defa9b2",
+      "size_bytes": 392327
+    },
+    "figures/tsnr_maps/hcptrt_sub-04_avgtsnr_coronal.png": {
+      "sha256": "d1d3b07bb470939314342aff2c59c9bb59fc3a2902169efa996fea0ea0f25a54",
+      "size_bytes": 257442
+    },
+    "figures/tsnr_maps/hcptrt_sub-04_avgtsnr_sagittal.png": {
+      "sha256": "2e78141749e587840affa4b32ba6271fe96c953cd86c11d64d63fe1482a81d56",
+      "size_bytes": 283919
     },
     "figures/tsnr_maps/hcptrt_sub-05_avgtsnr.png": {
       "sha256": "9e50be2fa800ebb85a8cdaff061a2a886e384376d12c2addf74595148e7d40aa",
@@ -555,6 +675,102 @@
       "sha256": "7b789a86069da5b5d17d639085fc516a981fda30004fe72581d5c3c1e0fd3868",
       "size_bytes": 315352
     },
+    "figures/tsnr_maps/mario3_avgtsnr.png": {
+      "sha256": "9b51e9c6b7033d309b58d4951a51e802caf8868f28f25df532902faec4bdd9c0",
+      "size_bytes": 379512
+    },
+    "figures/tsnr_maps/mario3_avgtsnr_coronal.png": {
+      "sha256": "26124fdaae45eebae60f4ec8aca1d0ef97f8513269ba475820e8aaa4fe404dca",
+      "size_bytes": 265782
+    },
+    "figures/tsnr_maps/mario3_avgtsnr_sagittal.png": {
+      "sha256": "388111f2de1ab2df6d77e8564aac9e9e4deb52556204eb2d637980fbaba3169d",
+      "size_bytes": 295033
+    },
+    "figures/tsnr_maps/mario3_coverage.png": {
+      "sha256": "466eef437e485e8bd227b863cfa027722cc7468e8de8bfa1ccbc45140ead4931",
+      "size_bytes": 697493
+    },
+    "figures/tsnr_maps/mario3_coverage_coronal.png": {
+      "sha256": "e40c7e3d77204470bec205627a17bacfc1fe4b03c7c818fe1badfc5b78130c8c",
+      "size_bytes": 485465
+    },
+    "figures/tsnr_maps/mario3_coverage_sagittal.png": {
+      "sha256": "0efeebb9d09d0607c246265ccc3f98b03aab70160304b9b55a7a2a8bcb5b5587",
+      "size_bytes": 546621
+    },
+    "figures/tsnr_maps/mario3_coverage_thr10.png": {
+      "sha256": "4c81bac8eaf9846fae4ed0c6fb43145400d9d0d726e2aebd7925e66717b4949a",
+      "size_bytes": 589837
+    },
+    "figures/tsnr_maps/mario3_coverage_thr10_coronal.png": {
+      "sha256": "61337f2d512a2460c5a67c315591b595a4e874114e2dd86d49ea257715172070",
+      "size_bytes": 417398
+    },
+    "figures/tsnr_maps/mario3_coverage_thr10_sagittal.png": {
+      "sha256": "7e85ac5141fcbf841f975b369ed251cdd08cc63782350f307f00e29db58db1fb",
+      "size_bytes": 458665
+    },
+    "figures/tsnr_maps/mario3_sub-01_avgtsnr.png": {
+      "sha256": "e915b5a25a855fbe0d99e3b01bcfd5234362e15b5e75229470c7b0905fcb6025",
+      "size_bytes": 408399
+    },
+    "figures/tsnr_maps/mario3_sub-01_avgtsnr_coronal.png": {
+      "sha256": "cdee21ce79d230dc89dd78674888da68e4e4031a2550bf023b75a593aba5eff1",
+      "size_bytes": 287449
+    },
+    "figures/tsnr_maps/mario3_sub-01_avgtsnr_sagittal.png": {
+      "sha256": "46bec0556b8422eb17da3b5b0452c7e1562a3cc73c091e173e43f26b01c596c0",
+      "size_bytes": 312462
+    },
+    "figures/tsnr_maps/mario3_sub-02_avgtsnr.png": {
+      "sha256": "7d689a287fd5e5514cd01956eb4292d9a30106dab9bd987835cfb5c9f985d923",
+      "size_bytes": 411999
+    },
+    "figures/tsnr_maps/mario3_sub-02_avgtsnr_coronal.png": {
+      "sha256": "1f1019773c521380ee2dbeead8b1a862270e1726ab78761c032acf343946c6e3",
+      "size_bytes": 273915
+    },
+    "figures/tsnr_maps/mario3_sub-02_avgtsnr_sagittal.png": {
+      "sha256": "52e557a3cc2f78fb67ceeca3c89d24f5c33127357781e9f82c9b76eca8a954cf",
+      "size_bytes": 294830
+    },
+    "figures/tsnr_maps/mario3_sub-03_avgtsnr.png": {
+      "sha256": "9a445d13c3ffe343ea5db1ec8a97bb91aeb4ced810710cfa4c795723ad3b9401",
+      "size_bytes": 403598
+    },
+    "figures/tsnr_maps/mario3_sub-03_avgtsnr_coronal.png": {
+      "sha256": "169cee2fef1bf963130c532e768b5ce1334c0fe600d0051051c9aee50b1e1d16",
+      "size_bytes": 274169
+    },
+    "figures/tsnr_maps/mario3_sub-03_avgtsnr_sagittal.png": {
+      "sha256": "77a25648938c354900ef89dbd9b11807c7f12fe3018a3c9c3c18087e550918ec",
+      "size_bytes": 302536
+    },
+    "figures/tsnr_maps/mario3_sub-05_avgtsnr.png": {
+      "sha256": "11f66c6263b004e2070ff80b2d7b6101da2a9d2493f242e57ef388e7c688c19c",
+      "size_bytes": 410528
+    },
+    "figures/tsnr_maps/mario3_sub-05_avgtsnr_coronal.png": {
+      "sha256": "c5c6b7404eabf47ed97c33a7d49b043253dc24eaa30803161800ba4be43394b3",
+      "size_bytes": 274198
+    },
+    "figures/tsnr_maps/mario3_sub-05_avgtsnr_sagittal.png": {
+      "sha256": "d506b6932aca8564d2a832f7581622da39bcc3d3c8d4194cdf1bd4004820f08f",
+      "size_bytes": 304146
+    },
+    "figures/tsnr_maps/mario3_sub-06_avgtsnr.png": {
+      "sha256": "5cea239d289b46d93702b4688e9a85837e45d7d29604a9c21cff877529776d40",
+      "size_bytes": 405732
+    },
+    "figures/tsnr_maps/mario3_sub-06_avgtsnr_coronal.png": {
+      "sha256": "03e117f0f3b481041d43989a4d9ca8da24599d66afbbee5bf13c2a3f978bb953",
+      "size_bytes": 285025
+    },
+    "figures/tsnr_maps/mario3_sub-06_avgtsnr_sagittal.png": {
+      "sha256": "beac37f9ae418ff19a6de0feea053b500c8742596051448bef3695e0beea6921",
+      "size_bytes": 311437
+    },
     "figures/tsnr_maps/mario_avgtsnr.png": {
       "sha256": "fcd677cebf7a7d5b560b32bc91f23059adffab54ffbb457e6b426aeca4982123",
       "size_bytes": 376065
@@ -651,41 +867,137 @@
       "sha256": "fd69cf7b010c8bbbc56a9a5b377a80fb545049c5cac7e96c9cc36782212d4b89",
       "size_bytes": 308083
     },
+    "figures/tsnr_maps/mariostars_avgtsnr.png": {
+      "sha256": "772332b27943c99d7ea3c1770b66d2a5754108291ce53911c7b5dd2d85880b98",
+      "size_bytes": 388203
+    },
+    "figures/tsnr_maps/mariostars_avgtsnr_coronal.png": {
+      "sha256": "5d181fec8490ab91359252e66ff96e439ebbff8213f792913d5ec115f6dada6a",
+      "size_bytes": 270995
+    },
+    "figures/tsnr_maps/mariostars_avgtsnr_sagittal.png": {
+      "sha256": "d4fc2bfd64bd3add53ae04c512ee1629cb89349b6d4e379adeddefc2e76cc918",
+      "size_bytes": 300829
+    },
+    "figures/tsnr_maps/mariostars_coverage.png": {
+      "sha256": "7e98e30b0c57d79fb6f0cf08d55cc9aa4e1c2c1fa55c36f8bb208514a264154f",
+      "size_bytes": 695476
+    },
+    "figures/tsnr_maps/mariostars_coverage_coronal.png": {
+      "sha256": "4e0345983b3ef2be5eab8ef97626f9217f42bd4505792e8cf677bc080c533eeb",
+      "size_bytes": 485987
+    },
+    "figures/tsnr_maps/mariostars_coverage_sagittal.png": {
+      "sha256": "7821d80ae86ecc7f25f823f667b33ff5ed87614165866b178a3641d350676ad9",
+      "size_bytes": 545076
+    },
+    "figures/tsnr_maps/mariostars_coverage_thr10.png": {
+      "sha256": "7e9186e30a5700c41d919e98de8a565ebdcce629a991c6461812340c45ab1807",
+      "size_bytes": 589697
+    },
+    "figures/tsnr_maps/mariostars_coverage_thr10_coronal.png": {
+      "sha256": "8350747bf0d20826e52e95d755285a46a8d0f0a6fb9bf10f91d767ecb9bc9e92",
+      "size_bytes": 417337
+    },
+    "figures/tsnr_maps/mariostars_coverage_thr10_sagittal.png": {
+      "sha256": "0a68ceea3790257e5e8961c244b2e70b71b8441a8f2a0f3ed53de6ce2ada58d2",
+      "size_bytes": 458609
+    },
+    "figures/tsnr_maps/mariostars_sub-01_avgtsnr.png": {
+      "sha256": "d0786ce98f889cb85cfd1b6c8671be21a34456de85801c1f4dc00892c34233dc",
+      "size_bytes": 412196
+    },
+    "figures/tsnr_maps/mariostars_sub-01_avgtsnr_coronal.png": {
+      "sha256": "2a6382fc3b4f5ea4accc0156b476027c4f292bc7bb440d50d93ac6a152bee07c",
+      "size_bytes": 291155
+    },
+    "figures/tsnr_maps/mariostars_sub-01_avgtsnr_sagittal.png": {
+      "sha256": "d751fe6b372751089c3bc17fc0da2ebd689cba65f07877fd32f658200032c7c6",
+      "size_bytes": 311043
+    },
+    "figures/tsnr_maps/mariostars_sub-02_avgtsnr.png": {
+      "sha256": "1bfb9f981d79aef0a8c52e08d0c90a626025c61464a0e2cce4961aa52de09644",
+      "size_bytes": 416455
+    },
+    "figures/tsnr_maps/mariostars_sub-02_avgtsnr_coronal.png": {
+      "sha256": "b2ca0ec90e4d7170d4f3a53c0b86831a4777a154fd84579619f93f2244ace428",
+      "size_bytes": 274844
+    },
+    "figures/tsnr_maps/mariostars_sub-02_avgtsnr_sagittal.png": {
+      "sha256": "c3fa425f679834b979a56fe05927e27e1ed4e3d862b1f8f7d90b3bc2b0cd05fc",
+      "size_bytes": 294690
+    },
+    "figures/tsnr_maps/mariostars_sub-03_avgtsnr.png": {
+      "sha256": "7c7277ff63081c4fe29ef7a3d65f9e40d111b2214859e0bad248b93f3b403240",
+      "size_bytes": 411168
+    },
+    "figures/tsnr_maps/mariostars_sub-03_avgtsnr_coronal.png": {
+      "sha256": "6d0bfd70e21837ab591f3304f33f328c71eb9c6d8d28751adc77857847a7b2c9",
+      "size_bytes": 276025
+    },
+    "figures/tsnr_maps/mariostars_sub-03_avgtsnr_sagittal.png": {
+      "sha256": "bb03506b166f8b4cadac2cef408bbbbfdee106767111d64e2a4f52ae56d39f8a",
+      "size_bytes": 305105
+    },
+    "figures/tsnr_maps/mariostars_sub-05_avgtsnr.png": {
+      "sha256": "1c5472008378dcaee402251b1b748cf0b94e7216f695d31c85103de87537bd6c",
+      "size_bytes": 422355
+    },
+    "figures/tsnr_maps/mariostars_sub-05_avgtsnr_coronal.png": {
+      "sha256": "860b879790a6be07055b531a72e397a8dc673fac2c8e46875a3c427a9475c498",
+      "size_bytes": 280207
+    },
+    "figures/tsnr_maps/mariostars_sub-05_avgtsnr_sagittal.png": {
+      "sha256": "cc7ba17acb817fc5e926adecce27368854dfdb39677830124495a154d9057591",
+      "size_bytes": 310103
+    },
+    "figures/tsnr_maps/mariostars_sub-06_avgtsnr.png": {
+      "sha256": "f0b56ce339fb908ca481beff21ed1eb2c28b34011841e5f129a7cef5b6e130f7",
+      "size_bytes": 412277
+    },
+    "figures/tsnr_maps/mariostars_sub-06_avgtsnr_coronal.png": {
+      "sha256": "f047fd5a328391c5d82e25aa33ecedf43930324c7e470f79ce68aae194bdb319",
+      "size_bytes": 287183
+    },
+    "figures/tsnr_maps/mariostars_sub-06_avgtsnr_sagittal.png": {
+      "sha256": "73b15b86aab87ee89d6ad4c7ea2b4da058449fab6b7760eae01af2422d88049f",
+      "size_bytes": 315950
+    },
     "figures/tsnr_maps/movie10_avgtsnr.png": {
-      "sha256": "7fc451c75e31f198feedc1a98c93c79ae95d89f7a843adc9c96da6cd1bf4624e",
-      "size_bytes": 387119
+      "sha256": "1df5eb033c9b4d076fbfe2c8e0a5394e6cb48aead0a79b6321097f6c537d71c3",
+      "size_bytes": 380848
     },
     "figures/tsnr_maps/movie10_avgtsnr_coronal.png": {
-      "sha256": "b77f0d575d18143ad427ae59f26db5609168533b28635110026a6fe3952476e9",
-      "size_bytes": 263861
+      "sha256": "d1beaaeab3b21f21490f920e3e7f06f553c76ee9340b95e3cc3da9e0851d51c9",
+      "size_bytes": 258930
     },
     "figures/tsnr_maps/movie10_avgtsnr_sagittal.png": {
-      "sha256": "4783279b511ea0b64f3b781a82de7d290e6359b3a1f864eb65c07087e2f9d212",
-      "size_bytes": 294699
+      "sha256": "46bdd4bf08cb255512b88560ab5093aa142e0841f75223af4fe92f3696e3be24",
+      "size_bytes": 289620
     },
     "figures/tsnr_maps/movie10_coverage.png": {
-      "sha256": "e378982e45df499505658f4fba95581aaaf3d3b74f07be348176ba1d29cb6b7d",
-      "size_bytes": 664733
+      "sha256": "bde2cacf5609acad0675f116e3bb45ee4a07c9b0d0bca407eedb882ab5902019",
+      "size_bytes": 661176
     },
     "figures/tsnr_maps/movie10_coverage_coronal.png": {
-      "sha256": "90cd44f512384d9d13ccdccccaf37abf6b3442c9b70c8f32a1fd80affdb7a292",
-      "size_bytes": 466411
+      "sha256": "30df0ad49e3c7c72f4bd5fece4e572e4268e93dcadffb4b670f1868bb18fe963",
+      "size_bytes": 464834
     },
     "figures/tsnr_maps/movie10_coverage_sagittal.png": {
-      "sha256": "8b670b39a38e2c1f9f3a3f78bfc1bb77487e66df4cf6f6cd1898275a89490523",
-      "size_bytes": 516484
+      "sha256": "7cc4d1af682db7d3d767eebf2aae25d819918344edc083c3250b68aa0d01ee04",
+      "size_bytes": 512186
     },
     "figures/tsnr_maps/movie10_coverage_thr10.png": {
-      "sha256": "34479c13adb5a4cdf0a0c6cd06de379ed21d3173a9ad9f8cf9d248f647f6e73e",
-      "size_bytes": 574698
+      "sha256": "4555643204d74f06831e77dff417e8362a77c20d5d7648a0db58a70bc9e7da54",
+      "size_bytes": 572801
     },
     "figures/tsnr_maps/movie10_coverage_thr10_coronal.png": {
-      "sha256": "30d2f07fb7144fa558a73f3f6acb3ff28cb8408917f5d3aefaa5657ba8a92ece",
-      "size_bytes": 407889
+      "sha256": "7a864c944e228285abeee2e8c11403a4b840d2d45cba5d6cf607a3025b5a8b06",
+      "size_bytes": 407364
     },
     "figures/tsnr_maps/movie10_coverage_thr10_sagittal.png": {
-      "sha256": "c7845be8f2de1627f36f1bf441c0c96f2ecddef825b465fcd8fb1dc7790b2f4b",
-      "size_bytes": 448524
+      "sha256": "65087ee07215c5fecd0cfe6a1ae708ea49072abff0cb6016241ca25091f28bc0",
+      "size_bytes": 447289
     },
     "figures/tsnr_maps/movie10_sub-01_avgtsnr.png": {
       "sha256": "67831e8cfe9c143ae0f26268b95c1304c3d68070ff416aa0e968cfc16765b81c",
@@ -722,6 +1034,18 @@
     "figures/tsnr_maps/movie10_sub-03_avgtsnr_sagittal.png": {
       "sha256": "d71edf4d157b4f3ab777dac329a0a0457f0013968b3597d43c85ad1b11af50d0",
       "size_bytes": 295115
+    },
+    "figures/tsnr_maps/movie10_sub-04_avgtsnr.png": {
+      "sha256": "c8cd37e27d8b8e7bd69e3a0e44a1ed2e67f71757d411f540ee72eb177dd46d1e",
+      "size_bytes": 399613
+    },
+    "figures/tsnr_maps/movie10_sub-04_avgtsnr_coronal.png": {
+      "sha256": "69e14d27c47468a7bee1ec5bc257e872506c99f9a4bf6703ab3e8a99259d99e0",
+      "size_bytes": 259026
+    },
+    "figures/tsnr_maps/movie10_sub-04_avgtsnr_sagittal.png": {
+      "sha256": "06bbca2ce81410d906fad668e5288b2c3bc7610307fbe1f70efc974b29082e55",
+      "size_bytes": 285545
     },
     "figures/tsnr_maps/movie10_sub-05_avgtsnr.png": {
       "sha256": "fdba5dc1646bee4adceafee2ce1df78b18daae0c6c82e1ae6bc5010a780209e7",
@@ -939,6 +1263,186 @@
       "sha256": "f09a5d47842e3b4e96fb01baca5169ccba164554159ee9c8a119a6772b22e186",
       "size_bytes": 313963
     },
+    "figures/tsnr_maps/ood_avgtsnr.png": {
+      "sha256": "17ae32e8cb74acc14fde02ba07b3373f761f5d1ca82b278824d0b4c949e8cebe",
+      "size_bytes": 401378
+    },
+    "figures/tsnr_maps/ood_avgtsnr_coronal.png": {
+      "sha256": "99cce749be10c5096e04c0511adad57ee8137efd27ad073b8a7999d9c4862480",
+      "size_bytes": 273759
+    },
+    "figures/tsnr_maps/ood_avgtsnr_sagittal.png": {
+      "sha256": "ef520dc6b2f4d7e55836c0221f3f75907e32f1d123f1099a59f68bff0ff84b1c",
+      "size_bytes": 305174
+    },
+    "figures/tsnr_maps/ood_coverage.png": {
+      "sha256": "3a9f37a51d03a0f1e2f909db0d0c237041ae2b5b8ff14634c59170dc14fb9e18",
+      "size_bytes": 654752
+    },
+    "figures/tsnr_maps/ood_coverage_coronal.png": {
+      "sha256": "6c05e7c34be8698c0060007a1c15be97fb5abcc727a7f75377e232c7cd8f9f1e",
+      "size_bytes": 458756
+    },
+    "figures/tsnr_maps/ood_coverage_sagittal.png": {
+      "sha256": "f8639905a3eab8d2832229b0f739c48f416c404c418f51a89e6a8e187d52e450",
+      "size_bytes": 510369
+    },
+    "figures/tsnr_maps/ood_coverage_thr10.png": {
+      "sha256": "9db746a56a89bf2a4c8ef72fa6d997f8463d7688d1e1815ab97304023d4f65b3",
+      "size_bytes": 577051
+    },
+    "figures/tsnr_maps/ood_coverage_thr10_coronal.png": {
+      "sha256": "86fce070a55401557f18b1b884f2b4bc6febe6b54eadc7deb3ef9f43e39d86e2",
+      "size_bytes": 407009
+    },
+    "figures/tsnr_maps/ood_coverage_thr10_sagittal.png": {
+      "sha256": "e6ee14b93f7057e6a65ed86dbca0cba8580275e662056457e68b887ebf6a4307",
+      "size_bytes": 448497
+    },
+    "figures/tsnr_maps/ood_sub-01_avgtsnr.png": {
+      "sha256": "ce91d0dc1cf0e050b40822d02f57dc49e452b46f113195c47b98dd980956b794",
+      "size_bytes": 411390
+    },
+    "figures/tsnr_maps/ood_sub-01_avgtsnr_coronal.png": {
+      "sha256": "9d78b7d872ac16c5c644383c5e3121f9a137b519b6cc4f223ac1d90c240e4503",
+      "size_bytes": 287051
+    },
+    "figures/tsnr_maps/ood_sub-01_avgtsnr_sagittal.png": {
+      "sha256": "a2eea84f25cc5053e60d63247c441172abd1542fac540d445e2a029a6a3089b3",
+      "size_bytes": 306261
+    },
+    "figures/tsnr_maps/ood_sub-02_avgtsnr.png": {
+      "sha256": "cb26ac45f03516d67341420eee403439ebd46812f48af5f7661a3be37320cd52",
+      "size_bytes": 421773
+    },
+    "figures/tsnr_maps/ood_sub-02_avgtsnr_coronal.png": {
+      "sha256": "568a3d0e00f4c40dbade4e3c3f6ad9f7fd06adb64f398e7513d83214f3c0ae93",
+      "size_bytes": 274758
+    },
+    "figures/tsnr_maps/ood_sub-02_avgtsnr_sagittal.png": {
+      "sha256": "71fde461e2285bae7de5d62737f6cd0a01256cac907b78941877d20f67ebbf28",
+      "size_bytes": 292767
+    },
+    "figures/tsnr_maps/ood_sub-03_avgtsnr.png": {
+      "sha256": "a01500173cc09f8dd29388bed01db14c94b54e95580020611a9907e9f472f653",
+      "size_bytes": 414897
+    },
+    "figures/tsnr_maps/ood_sub-03_avgtsnr_coronal.png": {
+      "sha256": "810e7b14d50f56fd9d20c7e369bc40ad43a670ddb8acda968f314c196dda47bf",
+      "size_bytes": 280362
+    },
+    "figures/tsnr_maps/ood_sub-03_avgtsnr_sagittal.png": {
+      "sha256": "9313181ba30087f9093902069d062d74f246fd00aebaea92e2d842da4b3c0864",
+      "size_bytes": 308723
+    },
+    "figures/tsnr_maps/ood_sub-05_avgtsnr.png": {
+      "sha256": "9ac7ad351515a2ad352ab0cbf566739939045b92e52b7c283493757f0650dee3",
+      "size_bytes": 433986
+    },
+    "figures/tsnr_maps/ood_sub-05_avgtsnr_coronal.png": {
+      "sha256": "94e0b66c16b352422717cc4db03edf7caeb8bc805cc9d71dcaa5ae495373c590",
+      "size_bytes": 280061
+    },
+    "figures/tsnr_maps/ood_sub-05_avgtsnr_sagittal.png": {
+      "sha256": "d239b7230e298bf316a70e3e81aa20d309f219a2b6b5c8516e7b5d809a0570d7",
+      "size_bytes": 309717
+    },
+    "figures/tsnr_maps/petit-prince_avgtsnr.png": {
+      "sha256": "1719dcc1a0f83fee1579baa44b60fc91ddf2619a226b92d9b8aabe0aa8355f2d",
+      "size_bytes": 391480
+    },
+    "figures/tsnr_maps/petit-prince_avgtsnr_coronal.png": {
+      "sha256": "c713e569dc090a631cd592a964798ed572d0b30a1c1e72d72122ecbca2f40d16",
+      "size_bytes": 271255
+    },
+    "figures/tsnr_maps/petit-prince_avgtsnr_sagittal.png": {
+      "sha256": "2d91ccc34665fb3f497e3b41f72a36d2cffce90352c2a2fac935dfe5fe4f7a0b",
+      "size_bytes": 300280
+    },
+    "figures/tsnr_maps/petit-prince_coverage.png": {
+      "sha256": "c6361d597eceb301c966392721e48ade943093a11bb597ce4d14c284a4f7db0f",
+      "size_bytes": 683395
+    },
+    "figures/tsnr_maps/petit-prince_coverage_coronal.png": {
+      "sha256": "4238c4e5a002e380e524940ab29ce72d2adcc3871b74c1b43bee6bd688b21525",
+      "size_bytes": 479261
+    },
+    "figures/tsnr_maps/petit-prince_coverage_sagittal.png": {
+      "sha256": "367843563c42d07318be54210edfeaa700803fb10cee25116d548ebc653e15d8",
+      "size_bytes": 533307
+    },
+    "figures/tsnr_maps/petit-prince_coverage_thr10.png": {
+      "sha256": "c7ab7fd96011411e3e356ae7793d8f1dd0b4141f460d162cfd19458183650b7f",
+      "size_bytes": 586328
+    },
+    "figures/tsnr_maps/petit-prince_coverage_thr10_coronal.png": {
+      "sha256": "de8b9133e479c2fac18d8897640de7ea0f978bd20deba8c53637a44caaa73384",
+      "size_bytes": 415438
+    },
+    "figures/tsnr_maps/petit-prince_coverage_thr10_sagittal.png": {
+      "sha256": "c50764d499f5f6c4bc6cd176cd38b715eaf05f4e7b2a6d5493f69967f628db9d",
+      "size_bytes": 456322
+    },
+    "figures/tsnr_maps/petit-prince_sub-01_avgtsnr.png": {
+      "sha256": "236a62f08ee1681c8be0f00f0d2b91671fcff41a5dacb4dc9cf1c45cc6bfeb9d",
+      "size_bytes": 418135
+    },
+    "figures/tsnr_maps/petit-prince_sub-01_avgtsnr_coronal.png": {
+      "sha256": "06a42038409974ce1a29b1d1af792d3b7bf5a8f7298c9933ed3884b78ab7a2ce",
+      "size_bytes": 289703
+    },
+    "figures/tsnr_maps/petit-prince_sub-01_avgtsnr_sagittal.png": {
+      "sha256": "5b7eaa64c7a34b9edb2295d69add2da26f2acb9523967ffbabab345146e02347",
+      "size_bytes": 309548
+    },
+    "figures/tsnr_maps/petit-prince_sub-02_avgtsnr.png": {
+      "sha256": "37ee7381beefad606f3a60cf3a24221f52386af08e89568a9ee7141ab279c5c9",
+      "size_bytes": 413687
+    },
+    "figures/tsnr_maps/petit-prince_sub-02_avgtsnr_coronal.png": {
+      "sha256": "4f869293bd7fc0980f456ecc20a7f392a10936723d408d40dbd40271197f7f9f",
+      "size_bytes": 281090
+    },
+    "figures/tsnr_maps/petit-prince_sub-02_avgtsnr_sagittal.png": {
+      "sha256": "11199d26022e20275c319d14c2cb51d46e094b7868fbcbbc48c4994ccf0eb87e",
+      "size_bytes": 302483
+    },
+    "figures/tsnr_maps/petit-prince_sub-03_avgtsnr.png": {
+      "sha256": "f96b413c4b97f40647af6f9ac6ae883b0f6aa39fdf2e396bd1d16cde412fcc44",
+      "size_bytes": 412599
+    },
+    "figures/tsnr_maps/petit-prince_sub-03_avgtsnr_coronal.png": {
+      "sha256": "23491f109cef4f0f0f2363eed6c61565bdd76287e2b3cf770b4e0db51c665af8",
+      "size_bytes": 279396
+    },
+    "figures/tsnr_maps/petit-prince_sub-03_avgtsnr_sagittal.png": {
+      "sha256": "c5cb0b29f1262b3852d7399b58d53066d61c0d4ddab135f00997fa80d202ae74",
+      "size_bytes": 310820
+    },
+    "figures/tsnr_maps/petit-prince_sub-05_avgtsnr.png": {
+      "sha256": "175e2b5a504a78a198cf9ce28b0800239e181557360b6d59f9cc425602900045",
+      "size_bytes": 420739
+    },
+    "figures/tsnr_maps/petit-prince_sub-05_avgtsnr_coronal.png": {
+      "sha256": "4524d1c87da68d6fcf3bd608f181fdab141d99f61b7508883b7421c50761f1c6",
+      "size_bytes": 279975
+    },
+    "figures/tsnr_maps/petit-prince_sub-05_avgtsnr_sagittal.png": {
+      "sha256": "b8b7e4feee22cf5bef3e8f53a90cd7d868c956e18a87b2deca77cd099b8acf0c",
+      "size_bytes": 310257
+    },
+    "figures/tsnr_maps/petit-prince_sub-06_avgtsnr.png": {
+      "sha256": "4c88dba6d68a86210edad14ae98274cdba6a9479ae2901da71e94fc6eeb6203f",
+      "size_bytes": 423058
+    },
+    "figures/tsnr_maps/petit-prince_sub-06_avgtsnr_coronal.png": {
+      "sha256": "a0b8d95664496d2fee5e560f29d911a9bcff9e550bd28c53de3ce552c2a572b0",
+      "size_bytes": 290150
+    },
+    "figures/tsnr_maps/petit-prince_sub-06_avgtsnr_sagittal.png": {
+      "sha256": "7d1d01c6fc41b32039beb9965be11c391a77cb8f574fb5683694ff4bb83775a0",
+      "size_bytes": 318696
+    },
     "figures/tsnr_maps/retinotopy_avgtsnr.png": {
       "sha256": "5571870748be5ad220ad0a9a9d0d2fe2cbf68a082e610e2d3d0a615d97573f32",
       "size_bytes": 403542
@@ -1022,6 +1526,90 @@
     "figures/tsnr_maps/retinotopy_sub-05_avgtsnr_sagittal.png": {
       "sha256": "181b450587288eaeeba5976864a6a4eb4180b80f21ecc7b7f57e61458e478bc7",
       "size_bytes": 319848
+    },
+    "figures/tsnr_maps/shinobi_avgtsnr.png": {
+      "sha256": "e99f1395f8bf6ff04f78c1c23699ac3b751a4a4cc83cb3774a442507ae977041",
+      "size_bytes": 384527
+    },
+    "figures/tsnr_maps/shinobi_avgtsnr_coronal.png": {
+      "sha256": "f8fbb5361d8b1e3da6a7471d4096696ae333a4e7453c06936ae5fc0dd2cd39aa",
+      "size_bytes": 270172
+    },
+    "figures/tsnr_maps/shinobi_avgtsnr_sagittal.png": {
+      "sha256": "a25b55878794abba5ee5628b26ef738cb2c060d74c30d0eab69451c35dfceae6",
+      "size_bytes": 296813
+    },
+    "figures/tsnr_maps/shinobi_coverage.png": {
+      "sha256": "340da798b05f66f10f075279b35a14c04df43c45df2483840cdc7789a8aaba42",
+      "size_bytes": 670381
+    },
+    "figures/tsnr_maps/shinobi_coverage_coronal.png": {
+      "sha256": "ed69aa9b617f18fa804bb6e4028a3ac6d7d11302dc5f2418afd674f5bc64e2c3",
+      "size_bytes": 468472
+    },
+    "figures/tsnr_maps/shinobi_coverage_sagittal.png": {
+      "sha256": "8f4bdbe780263b496e1da5504330a910cfb8c4a0467e39920c9b3b7ac03324e9",
+      "size_bytes": 523548
+    },
+    "figures/tsnr_maps/shinobi_coverage_thr10.png": {
+      "sha256": "df9289bca4a8edcd62bc273aed95867866dcba6dd2b3b763ee48e5ae5568b704",
+      "size_bytes": 577548
+    },
+    "figures/tsnr_maps/shinobi_coverage_thr10_coronal.png": {
+      "sha256": "2ccde5493b769fa050abc69ac728b59f606011f5700669a1c1d895a9f50b6598",
+      "size_bytes": 408843
+    },
+    "figures/tsnr_maps/shinobi_coverage_thr10_sagittal.png": {
+      "sha256": "8ea202d7329910a6fb48829104c6b303564456d9c6eea191c4719e8e8f931778",
+      "size_bytes": 449726
+    },
+    "figures/tsnr_maps/shinobi_sub-01_avgtsnr.png": {
+      "sha256": "794e6c34afcc6596033b8936fc2ae8c5becbdf2b53b9047cf6eb3b4bffb1dd79",
+      "size_bytes": 410305
+    },
+    "figures/tsnr_maps/shinobi_sub-01_avgtsnr_coronal.png": {
+      "sha256": "63daf359716836acfbdfed80d7510f02fd12482001e9bc74bf87b7f8aa31fcb3",
+      "size_bytes": 289784
+    },
+    "figures/tsnr_maps/shinobi_sub-01_avgtsnr_sagittal.png": {
+      "sha256": "95eb2fdeeacb90c23f7b9901f7c2dce6faa8d25c0aa7434655c13300dc318e35",
+      "size_bytes": 308667
+    },
+    "figures/tsnr_maps/shinobi_sub-02_avgtsnr.png": {
+      "sha256": "42e5ba1b1e5a67b7c504756c5eea1950db4b9f89c48649e16f2be4cf7e6f4fed",
+      "size_bytes": 412319
+    },
+    "figures/tsnr_maps/shinobi_sub-02_avgtsnr_coronal.png": {
+      "sha256": "e67af492826ed4047a0f66c98e117830aa873dd710036851965d0a0e52febb5a",
+      "size_bytes": 272956
+    },
+    "figures/tsnr_maps/shinobi_sub-02_avgtsnr_sagittal.png": {
+      "sha256": "3ecf32ef5cb651148b08a575a1a6b5f0bfddc3ccf90e5ae28aac7dc97fffa6bb",
+      "size_bytes": 293346
+    },
+    "figures/tsnr_maps/shinobi_sub-04_avgtsnr.png": {
+      "sha256": "074f94e983cdaf70d4000ec1a1c45838c841d955af3f7afac61dfda61de98102",
+      "size_bytes": 401153
+    },
+    "figures/tsnr_maps/shinobi_sub-04_avgtsnr_coronal.png": {
+      "sha256": "8171f6a5e09d9d52710a35f2ed3e974ea30e51e53a635a3e99e7820c0ffc4e50",
+      "size_bytes": 267549
+    },
+    "figures/tsnr_maps/shinobi_sub-04_avgtsnr_sagittal.png": {
+      "sha256": "b5bb625a3ed64038536cb4072320fc361801c4084e90eb826a89fe98579f0285",
+      "size_bytes": 295381
+    },
+    "figures/tsnr_maps/shinobi_sub-06_avgtsnr.png": {
+      "sha256": "a66a02ee0047747852009d0bd52b2addf5df9d3f0b9387746c8e41b06019c09f",
+      "size_bytes": 404827
+    },
+    "figures/tsnr_maps/shinobi_sub-06_avgtsnr_coronal.png": {
+      "sha256": "6e5cf4afd3263fad3dba72106920e605680e607fd236672262b726d39636b85a",
+      "size_bytes": 279815
+    },
+    "figures/tsnr_maps/shinobi_sub-06_avgtsnr_sagittal.png": {
+      "sha256": "aa6975bc59c299a7f5acca18ec445c3faa0f9f60fadf10785ac50b748da24b7c",
+      "size_bytes": 308751
     },
     "figures/tsnr_maps/things_avgtsnr.png": {
       "sha256": "e3b567f798081fff06702c9d0316992e648a99011ed2945396055934b116411f",
@@ -1107,9 +1695,93 @@
       "sha256": "1fe1fb31ca514b7d4ca436723eaa4a618f1f53d93a47e1c2e824942625622e9f",
       "size_bytes": 307069
     },
+    "figures/tsnr_maps/triplets_avgtsnr.png": {
+      "sha256": "745dccf7319c020ef78d6d18b1210e0252185221a6a18e7773a9d00cc55cb4ef",
+      "size_bytes": 386290
+    },
+    "figures/tsnr_maps/triplets_avgtsnr_coronal.png": {
+      "sha256": "1e69f19d04c2a9325372ded571bc8309c28e6a122e7ecbae0f9a9b0ceb6a7d3b",
+      "size_bytes": 267488
+    },
+    "figures/tsnr_maps/triplets_avgtsnr_sagittal.png": {
+      "sha256": "1dd36a5322cd8e87b5c0030f409a6d33ce1f88a14f88560d7ef1cb591c1ec7ab",
+      "size_bytes": 298475
+    },
+    "figures/tsnr_maps/triplets_coverage.png": {
+      "sha256": "e4f5e5da5b43456a84d4a1d06f67b069556cab5a96f663d81d095cd0e593a429",
+      "size_bytes": 640251
+    },
+    "figures/tsnr_maps/triplets_coverage_coronal.png": {
+      "sha256": "4fc6bc908a70c74378e63790278a55f40d3cd4e9fc39847b74aebd1ed7012d9a",
+      "size_bytes": 450866
+    },
+    "figures/tsnr_maps/triplets_coverage_sagittal.png": {
+      "sha256": "ce2af6510746f77f026fd45ae18708b4dbd79ed5e0f82dd436158154778610b1",
+      "size_bytes": 499594
+    },
+    "figures/tsnr_maps/triplets_coverage_thr10.png": {
+      "sha256": "173cf13540e3008bbba8ed5346d1269c1d7a656c62a0477a112b5e26114ad570",
+      "size_bytes": 570688
+    },
+    "figures/tsnr_maps/triplets_coverage_thr10_coronal.png": {
+      "sha256": "f24a4f016b64597dc7ba9c46c5cbd0e38eb63b3c93939bf5672c11a6d3e05b46",
+      "size_bytes": 404494
+    },
+    "figures/tsnr_maps/triplets_coverage_thr10_sagittal.png": {
+      "sha256": "5aa21ecdd27d4b8c3f6d1c5d3b5ced967bec972f19bbd0f21f5eab1f31a5a4c0",
+      "size_bytes": 444965
+    },
+    "figures/tsnr_maps/triplets_sub-01_avgtsnr.png": {
+      "sha256": "6578e36071b16142bd990f8111c3b2790700aec073e8374a8f53830cff47f553",
+      "size_bytes": 411836
+    },
+    "figures/tsnr_maps/triplets_sub-01_avgtsnr_coronal.png": {
+      "sha256": "89efecb0cc16ccc8bfb696dbbee89372f60e0c5a089d7d4fd07659d99eca9e44",
+      "size_bytes": 287062
+    },
+    "figures/tsnr_maps/triplets_sub-01_avgtsnr_sagittal.png": {
+      "sha256": "045ebbab6c3f7251e7ae2707281353b2a894518c131bb803000e4682f6144aea",
+      "size_bytes": 313364
+    },
+    "figures/tsnr_maps/triplets_sub-02_avgtsnr.png": {
+      "sha256": "42eb3af20a6366cb7c7c50567cc66e387c2be21b26729eb59ae2dfbf77862c34",
+      "size_bytes": 405363
+    },
+    "figures/tsnr_maps/triplets_sub-02_avgtsnr_coronal.png": {
+      "sha256": "c3b6dd03017745f69648d0d4e29da197a38b296c51192d7eac8c9321605dada8",
+      "size_bytes": 268993
+    },
+    "figures/tsnr_maps/triplets_sub-02_avgtsnr_sagittal.png": {
+      "sha256": "cff902ec15004d3bfbc9d485db9fe7ff77f028c93391fa14feaec5a01d759ab1",
+      "size_bytes": 288684
+    },
+    "figures/tsnr_maps/triplets_sub-03_avgtsnr.png": {
+      "sha256": "f7c7620643292a5ecbf0efefc56ae2a83e5ef1a4a1cdea331cb22f5266cae26d",
+      "size_bytes": 385246
+    },
+    "figures/tsnr_maps/triplets_sub-03_avgtsnr_coronal.png": {
+      "sha256": "730e54300a2b2132baa5af1c53d3084e643992991699afab71534a1bbbb439e0",
+      "size_bytes": 259040
+    },
+    "figures/tsnr_maps/triplets_sub-03_avgtsnr_sagittal.png": {
+      "sha256": "27a3a1c7df3b3a2139eb913116ebbaef682a692dda207198b59176715cd48b07",
+      "size_bytes": 285453
+    },
+    "figures/tsnr_maps/triplets_sub-06_avgtsnr.png": {
+      "sha256": "aa03cf353a236cca3592e9ec5fb1b2e46b501262b910462555b4c8a5c07c9f1d",
+      "size_bytes": 408668
+    },
+    "figures/tsnr_maps/triplets_sub-06_avgtsnr_coronal.png": {
+      "sha256": "9e761b62ceaf233e5b777978c24be63b2fe3e6c0d599f5f9c53d0b41ff5d619b",
+      "size_bytes": 282581
+    },
+    "figures/tsnr_maps/triplets_sub-06_avgtsnr_sagittal.png": {
+      "sha256": "b6f1d5b08a6c2a5705b4b6a32789574c9c9132ba3e8223e9eb6a7b6f54cfe973",
+      "size_bytes": 310596
+    },
     "qa_figure.png": {
-      "sha256": "6918ba419a2c87473b3be1a95bcd8b87a3408323cf318b4654b63718b35f9336",
-      "size_bytes": 1977784
+      "sha256": "a117613045653b21f99208111f2f7f4a392d2b29eac0161cfa1c0fb338f4a3dd",
+      "size_bytes": 1983739
     },
     "qa_figure.svg": {
       "sha256": "99353ee333fd51d157221d13a37428f25c302b987b582d1bb921f58b1d7fb28f",
@@ -1128,20 +1800,20 @@
       "size_bytes": 21850
     },
     "tables/atlas_tsnr/friends.tsv": {
-      "sha256": "97cd1cc65d98f75315e60bcbf756b42a7405110ccb39c46f376155f9f4b7b0e1",
-      "size_bytes": 935628
+      "sha256": "14a105c02a7c2acc2d213edb1a8f94b1bc0ff109b19d0422ddea04aaa592fd38",
+      "size_bytes": 1013815
     },
     "tables/atlas_tsnr/gamepad.tsv": {
       "sha256": "085f1d9d416046262f1437ee72384a2ecac70072f1fff213b9f1074457267d0d",
       "size_bytes": 22772
     },
     "tables/atlas_tsnr/harrypotter.tsv": {
-      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
-      "size_bytes": 1
+      "sha256": "0906637f3d40e3c221ee601662f3cb3ba77d74ac76f2e32ccb429f12b268d251",
+      "size_bytes": 25374
     },
     "tables/atlas_tsnr/hcptrt.tsv": {
-      "sha256": "99014b33315cc6238de7e693636f92200426ca9250627eed7c3c2b78cb466ae8",
-      "size_bytes": 363596
+      "sha256": "8ac362cdf0fc85313b03fdd5456c455ce94c5f1fa4918078a51d86b9ccad0467",
+      "size_bytes": 431112
     },
     "tables/atlas_tsnr/langlocalizer.tsv": {
       "sha256": "b78ccc20dc9958b21fad3ae0c1cc0b9e3abb4700bfb3226b2a5059b8ce013b04",
@@ -1152,16 +1824,16 @@
       "size_bytes": 290216
     },
     "tables/atlas_tsnr/mario3.tsv": {
-      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
-      "size_bytes": 1
+      "sha256": "9c30c5b1897cf7116bf72acaac7d72ce1384086d047e3592aeccf611fc8e19a7",
+      "size_bytes": 218898
     },
     "tables/atlas_tsnr/mariostars.tsv": {
-      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
-      "size_bytes": 1
+      "sha256": "b051322266a30f07bdb2628ce9d14813080927f412055d22c0fbae40bebdf79c",
+      "size_bytes": 133874
     },
     "tables/atlas_tsnr/movie10.tsv": {
-      "sha256": "e2629f686f921dcec4ad7d5be1b1e343fc74d4d31dc7fb3970a5d98c41a5d48b",
-      "size_bytes": 204072
+      "sha256": "d0b9d8a6ce89719a2701c9b54cefeb5e9548d355c04f943d1fb315b784fbce45",
+      "size_bytes": 244894
     },
     "tables/atlas_tsnr/multfs.tsv": {
       "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
@@ -1172,32 +1844,32 @@
       "size_bytes": 64922
     },
     "tables/atlas_tsnr/narratives.tsv": {
-      "sha256": "b4342d65a0de0568c9fac7a3db8f6d59b09e73dcffc67be125c3fb483d7e7237",
-      "size_bytes": 275399
+      "sha256": "c5ff4eeac20c50e0d381238e5b03555dd6c73b648ed91a3b6a027af56c27668e",
+      "size_bytes": 300182
     },
     "tables/atlas_tsnr/ood.tsv": {
-      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
-      "size_bytes": 1
+      "sha256": "5f99194e2861411c61184a3ff4fd4186084c05cd395b8a84c5344c414095a788",
+      "size_bytes": 30922
     },
     "tables/atlas_tsnr/petit-prince.tsv": {
-      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
-      "size_bytes": 1
+      "sha256": "c84f901be6c275d2757444e5a65b3447e798fcb93200305f900838286ff68699",
+      "size_bytes": 61825
     },
     "tables/atlas_tsnr/retinotopy.tsv": {
       "sha256": "8ab5c6f965a47cae6163ce36e5598a69bfb571bc383e08de864a0757a4b847e3",
       "size_bytes": 44852
     },
     "tables/atlas_tsnr/shinobi.tsv": {
-      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
-      "size_bytes": 1
+      "sha256": "7472ea2cb62f83be81afa027d4d5dc8346051cdcaf8c0748e4b5dae1f86c0a34",
+      "size_bytes": 144630
     },
     "tables/atlas_tsnr/things.tsv": {
       "sha256": "a3add0a043cc12a1f728f9a1d6d9360b7439d858e98b7e2f39b945d3740932e3",
       "size_bytes": 529181
     },
     "tables/atlas_tsnr/triplets.tsv": {
-      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
-      "size_bytes": 1
+      "sha256": "69139e9fa90f2ad6f00903b81cf9b8fbf66f4f3d4e4f72272247a6220944dada",
+      "size_bytes": 234966
     },
     "tables/emotion-videos.tsv": {
       "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
@@ -1271,6 +1943,26 @@
       "sha256": "9ec8ec3a9a75c63c1cd8c758ccf7bb8bc546966ce6eb12d4fe48614205697ef1",
       "size_bytes": 59646
     },
+    "tables/summary/by_dataset.tsv": {
+      "sha256": "82723654a5411be6fc9b0a8c326ff4337f1318b641c0fb5ea27b74d0391794de",
+      "size_bytes": 942
+    },
+    "tables/summary/by_region_group.tsv": {
+      "sha256": "3c40f219c989b4e51435a37ff1a0c9bade622f1a5e26ad42183f8e06b6f4c367",
+      "size_bytes": 435
+    },
+    "tables/summary/by_subject.tsv": {
+      "sha256": "b2dfd66e57e93349582b5b1a05901ce453e6f630bb92d5da4247219b2024a82f",
+      "size_bytes": 307
+    },
+    "tables/summary/coverage.tsv": {
+      "sha256": "d1b7214407311c0b65497c522a44922f174144ea0d9b95465211615cc789cc8d",
+      "size_bytes": 644
+    },
+    "tables/summary/overall.tsv": {
+      "sha256": "13362a8f6e096f667fa7f28793514a90acc4d4fb2ab9aeba392081fd0a53a984",
+      "size_bytes": 696
+    },
     "tables/things.tsv": {
       "sha256": "7cd5d6a15261081f5c46ae177b477cfe45615eb8b7876e4ca39deeeaf137b9b9",
       "size_bytes": 224937
@@ -1280,10 +1972,10 @@
       "size_bytes": 92911
     }
   },
-  "recorded_at": "2026-10-04T18:32:53+00:00",
+  "recorded_at": "2026-12-02T16:11:43+00:00",
   "repository": {
-    "branch": "enable-annex-remotes",
-    "commit": "c61af453b8de20ac89fb1d16c56bd6735d69ca31",
+    "branch": "qa-summary",
+    "commit": "dd530adcd81a5e1cd69a5fc0d24fdb2c2395f650",
     "dirty": true,
     "remote": "git@github.com:courtois-neuromod/cneuromod.all.qa_figures.git",
     "toplevel": "/home/pbellec/git/cneuromod.all.qa_figures"
@@ -1292,6 +1984,7 @@
   "tasks": [
     "run-qc-measures",
     "run-atlas-tsnr",
+    "run-qa-summary",
     "run-figure-layout",
     "run-notebooks",
     "export-figure"
