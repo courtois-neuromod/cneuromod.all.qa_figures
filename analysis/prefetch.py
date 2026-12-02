@@ -25,7 +25,7 @@ from airoh.datalad import load_known_failures, prefetch_pattern, save_known_fail
 from bids.layout import parse_file_entities
 
 from analysis.atlas_labels import ATLAS_GLOB
-from analysis.atlas_tsnr import RUN_TSNR_GLOB
+from analysis.atlas_tsnr import RUN_TSNR_GLOBS
 from analysis.datasets import list_datasets
 from analysis.tsnr_maps import SUBJECT_AVG_GLOB
 
@@ -37,7 +37,7 @@ from analysis.tsnr_maps import SUBJECT_AVG_GLOB
 # it lives at the cneuromod.all root, not nested under a functional dataset.
 _TARGETS = [
     ("mriqc", ["*_bold.json", "*_timeseries.tsv"]),
-    ("tsnr", [SUBJECT_AVG_GLOB, RUN_TSNR_GLOB]),
+    ("tsnr", [SUBJECT_AVG_GLOB, *RUN_TSNR_GLOBS]),
 ]
 
 
