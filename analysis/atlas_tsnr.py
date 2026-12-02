@@ -22,6 +22,9 @@ from analysis.atlas_labels import ATLAS_SPACE, load_region_table, subject_atlas_
 
 SPACE = ATLAS_SPACE
 RUN_TSNR_GLOB = f"sub-*/ses-*/func/sub-*_ses-*_task-*_space-{SPACE}_stat-tsnr_statmap.nii.gz"
+# Single-session datasets (e.g. harrypotter) have no ses-* level: sub-*/func/...
+RUN_TSNR_GLOB_NOSES = f"sub-*/func/sub-*_task-*_space-{SPACE}_stat-tsnr_statmap.nii.gz"
+RUN_TSNR_GLOBS = (RUN_TSNR_GLOB, RUN_TSNR_GLOB_NOSES)
 
 
 def _collapse_to_groups(parcel_rows):
@@ -102,7 +105,7 @@ def extract_region_tsnr(dataset, cneuromod_dir, output_dir, atlases_dir,
     root = Path(cneuromod_dir)
     tsnr_dir = root / dataset / "tsnr"
 
-    run_files = sorted(tsnr_dir.glob(RUN_TSNR_GLOB))
+    run_files = sorted(f for g in RUN_TSNR_GLOBS for f in tsnr_dir.glob(g))
     if not run_files:
         if strict:
             raise RuntimeError(
