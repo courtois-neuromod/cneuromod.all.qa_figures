@@ -8,9 +8,9 @@ cneuromod.dash site) can render them without access to the Datalad superdataset.
 Values are rounded to 0.1 (NIfTI has no float16; gzip compresses rounded floats well)
 to keep git small:
   all_datasets_avgtsnr.nii.gz            grand average (each subject weighted equally)
-  all_datasets_coverage.nii.gz           fraction of subjects with tSNR > COVERAGE_THRESHOLD
+  all_datasets_coverage_thr{N}.nii.gz    fraction of subjects with tSNR > N, N in COVERAGE_THRESHOLDS
   {dataset}_avgtsnr.nii.gz               dataset average
-  {dataset}_coverage.nii.gz              dataset coverage
+  {dataset}_coverage_thr{N}.nii.gz       dataset coverage at threshold N
   sub-XX_avgtsnr.nii.gz                  one subject, averaged across datasets
 """
 
@@ -26,7 +26,9 @@ RUN_TSNR_GLOBS = (
     f"sub-*/ses-*/func/sub-*_ses-*_task-*_space-{SPACE}_stat-tsnr_statmap.nii.gz",
     f"sub-*/func/sub-*_task-*_space-{SPACE}_stat-tsnr_statmap.nii.gz",
 )
-COVERAGE_THRESHOLD = 10
+# Same thresholds as the paper's coverage montage (notebooks/tsnr_maps.ipynb): 30 is the
+# stricter "good signal" cut, 10 flags near-total dropout.
+COVERAGE_THRESHOLDS = (30, 10)
 
 
 def _present(tsnr_dir, patterns):
@@ -116,11 +118,13 @@ def write_tsnr_niftis(cneuromod_dir, output_dir, brain_mask_path, datasets=None)
     pooled = [src for sources in per_dataset.values() for src in sources.values()]
     for dataset, sources in per_dataset.items():
         emit(average_image(list(sources.values())), f"{dataset}_avgtsnr")
-        emit(coverage_image(list(sources.values()), COVERAGE_THRESHOLD, brain_mask_path),
-             f"{dataset}_coverage")
+        for thr in COVERAGE_THRESHOLDS:
+            emit(coverage_image(list(sources.values()), thr, brain_mask_path),
+                 f"{dataset}_coverage_thr{thr}")
     if pooled:
         emit(average_image(pooled), "all_datasets_avgtsnr")
-        emit(coverage_image(pooled, COVERAGE_THRESHOLD, brain_mask_path), "all_datasets_coverage")
+        for thr in COVERAGE_THRESHOLDS:
+            emit(coverage_image(pooled, thr, brain_mask_path), f"all_datasets_coverage_thr{thr}")
     # One map per subject, pooled across the datasets that subject took part in.
     by_subject = {}
     for sources in per_dataset.values():

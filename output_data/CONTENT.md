@@ -95,5 +95,5 @@ diffable.
 - `tsnr_maps/{sub-XX|dataset|all_datasets}_avgtsnr.nii.gz` — average tSNR in MNI152NLin2009cAsym
   space, per subject (pooled across datasets), per dataset, and grand average (each subject
   weighted equally). Values rounded to 0.1.
-- `tsnr_maps/{dataset|all_datasets}_coverage.nii.gz` — fraction of subjects with tSNR > 10 at each
-  in-brain voxel.
+- `tsnr_maps/{dataset|all_datasets}_coverage_thr{30|10}.nii.gz` — fraction of subjects with
+  tSNR above the threshold (30 or 10, as in the paper's coverage montage) at each in-brain voxel.

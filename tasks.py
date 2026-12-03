@@ -248,7 +248,7 @@ def run_tsnr_niftis(c, dataset=None):
     Save the average tSNR and coverage maps as NIfTI files.
 
     Writes per-subject, per-dataset and grand-average tSNR maps plus coverage
-    maps (fraction of subjects with tSNR > 10) to output_data/tsnr_maps/, as
+    maps (fraction of subjects with tSNR > 30 and > 10) to output_data/tsnr_maps/, as
     float32 .nii.gz rounded to 0.1 so they stay small enough to commit. Reads only
     files already on disk (retrieval is ``invoke fetch``'s job). Cheap enough to
     always re-run.
