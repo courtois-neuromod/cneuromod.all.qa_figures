@@ -1,10 +1,11 @@
 /qc_measures/
 /scans/
 *.csv
-# Guard: nothing in this pipeline writes NIfTI to output_data/ anymore (tSNR
-# montages are rendered straight from source_data and never persisted here),
-# but keep this as a safety net against a stray large binary being committed.
+# Guard against a stray large binary being committed. The one deliberate exception
+# is tsnr_maps/: small rounded average-tSNR / coverage maps (`invoke run-tsnr-niftis`)
+# that downstream projects (cneuromod.dash) render without the Datalad superdataset.
 *.nii.gz
+!/tsnr_maps/*.nii.gz
 
 # Provenance is a tracked output: it is the record of what produced everything
 # else here. It changes on every run, by design.

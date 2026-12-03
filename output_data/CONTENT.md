@@ -89,3 +89,11 @@ sentinel used by `invoke run-notebooks`.
 📝 Note: `tables/` and `figures/` (plus `qa_figure.png`/`qa_figure.svg`) are
 **tracked in Git** — no NIfTI is stored here, so these outputs stay small and
 diffable.
+
+## tSNR NIfTI maps (from `invoke run-tsnr-niftis`)
+
+- `tsnr_maps/{sub-XX|dataset|all_datasets}_avgtsnr.nii.gz` — average tSNR in MNI152NLin2009cAsym
+  space, per subject (pooled across datasets), per dataset, and grand average (each subject
+  weighted equally). Values rounded to 0.1.
+- `tsnr_maps/{dataset|all_datasets}_coverage.nii.gz` — fraction of subjects with tSNR > 10 at each
+  in-brain voxel.

@@ -240,6 +240,29 @@ def run_atlas_tsnr(c, dataset=None, smoke=False, strict=False):
         )
 
 
+@task(help={
+    "dataset": "Comma-separated dataset names (default: all with tSNR maps on disk).",
+})
+def run_tsnr_niftis(c, dataset=None):
+    """
+    Save the average tSNR and coverage maps as NIfTI files.
+
+    Writes per-subject, per-dataset and grand-average tSNR maps plus coverage
+    maps (fraction of subjects with tSNR > 10) to output_data/tsnr_maps/, as
+    float32 .nii.gz rounded to 0.1 so they stay small enough to commit. Reads only
+    files already on disk (retrieval is ``invoke fetch``'s job). Cheap enough to
+    always re-run.
+    """
+    from analysis.mni152 import fetch_mni152_templates
+    from analysis.tsnr_niftis import write_tsnr_niftis
+
+    _, mask_path = fetch_mni152_templates(_nilearn_dir(c))
+    names = [d.strip() for d in dataset.split(",")] if dataset else None
+    write_tsnr_niftis(
+        _cneuromod_dir(c), Path(c.config.get("output_data_dir")), mask_path, names
+    )
+
+
 @task
 def run_qa_summary(c):
     """
@@ -366,6 +389,7 @@ def run(c, dataset=None, smoke=False, strict=False, force=False):
     run_qc_measures(c, dataset=dataset, smoke=smoke, strict=strict)
     run_atlas_tsnr(c, dataset=dataset, smoke=smoke, strict=strict)
     run_qa_summary(c)
+    run_tsnr_niftis(c, dataset=None if smoke else dataset)
     # Panel geometry has to be on disk before the notebooks size their figures
     # against it; the export then recomposes the montage from the fresh panels.
     run_figure_layout(c)
@@ -448,6 +472,13 @@ def clean_atlas_tsnr(c):
 
 
 @task
+def clean_tsnr_niftis(c):
+    """Remove output_data/tsnr_maps/."""
+    from airoh.utils import clean_folder
+    clean_folder(c, "output_data_dir", "tsnr_maps/*.nii.gz")
+
+
+@task
 def clean_qa_summary(c):
     """Remove the summary tables."""
     from airoh.utils import clean_folder
@@ -485,6 +516,7 @@ def clean(c):
     clean_qc_measures(c)
     clean_atlas_tsnr(c)
     clean_qa_summary(c)
+    clean_tsnr_niftis(c)
     clean_figures(c)
     clean_figure(c)
 
